@@ -1,37 +1,44 @@
-# Python bytecode
+# -------------------------------
+# Python
+# -------------------------------
 __pycache__/
 *.py[cod]
-*$py.class
+*.pyo
+*.pyd
+*.pyc
 
-# Virtual environment
+# C extensions
+*.so
+
+# Virtual environments
 venv/
-ENV/
 env/
-.venv/
+ENV/
+.env/
 
-# IDE/editor files
+# -------------------------------
+# IDEs / Editors
+# -------------------------------
+# VS Code
 .vscode/
+# PyCharm
 .idea/
-*.sublime-project
-*.sublime-workspace
 
+# -------------------------------
 # System files
+# -------------------------------
 .DS_Store
 Thumbs.db
 
-# Pytest cache
-.pytest_cache/
-
-# Coverage reports
-htmlcov/
-.coverage
-
-# Logs
+# -------------------------------
+# Logs / temporary files
+# -------------------------------
 *.log
+*.tmp
+*.bak
 
-# Outputs
-*.bin
-*.txt
-output_*.txt
-output_*.bin
+# -------------------------------
+# Bytecode / cache folders in src/
+# -------------------------------
+src/**/__pycache__/
 
