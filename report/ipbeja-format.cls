@@ -9,7 +9,7 @@
 author: João Paulo Barros (joao.barros@ipbeja.pt)
 ]
 
-\LoadClass[12pt,a4paper,oneside]{memoir}
+\LoadClass[10pt,a4paper,oneside]{memoir}
 
 % --- Language Option Handling ---
 \def\LangOptPT{PTValue} % Internal unique value for Portuguese (actual content doesn't matter for \ifx if \let is used)
@@ -36,7 +36,8 @@ author: João Paulo Barros (joao.barros@ipbeja.pt)
 \RequirePackage[top=4cm, bottom=3cm, left=3.5cm, right=2.5cm]{geometry}
 \RequirePackage{setspace}
 
-\RequirePackage{ebgaramond}
+%\RequirePackage{ebgaramond}
+\setmainfont{Arial}
 \RequirePackage{fontspec}
 \RequirePackage{amsmath}
 \RequirePackage{unicode-math}
@@ -220,7 +221,7 @@ author: João Paulo Barros (joao.barros@ipbeja.pt)
     \renewcommand*{\printchaptertitle}[1]{%
         \noindent\rule{\textwidth}{2pt}\\[0.001cm]
         \vspace{\baselineskip}%
-        \noindent\fontsize{25}{30}\selectfont\scshape \@chapapp\ \thechapter\par\nobreak~\\
+        %\noindent\fontsize{25}{30}\selectfont\scshape \@chapapp\ \thechapter\par\nobreak~\\
         \vspace*{-24pt}%
         \noindent\chaptitlefont ##1\par\nobreak
         \noindent\doublerule[1pt]{2pt}\par\nobreak

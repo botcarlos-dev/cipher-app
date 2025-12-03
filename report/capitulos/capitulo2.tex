@@ -1,102 +1,59 @@
-\chapter{Este é o título deste capítulo}
-\label{cap2}
-Este capítulo exemplifica a utilização de referências, figuras, tabelas e listagens.
+\chapter{Fundamentos Teóricos das Cifras}
 
-\section{Titulo de uma secção}
-\label{sec}
-Este é primeiro parágrafo desta secção.
+As cifras clássicas são técnicas de criptografia desenvolvidas antes da era digital, normalmente trabalhando com texto puro e operações simples de substituição e transposição.
 
-Uma equação $x = \frac{-b + \sqrt{b^2 - 4ac}}{2a}$.
+\section{Cifra de Vigenère}
+A cifra de Vigenère é uma cifra polialfabética de substituição, que utiliza uma tabela (\textit{tabula recta}) para aplicar uma chave repetida sobre a mensagem. Cada letra do texto é substituída por outra de acordo com a interseção da linha da chave e da coluna da letra original na tabela.  
+Principais características:
+\begin{itemize}
+    \item Uso de uma chave de tamanho variável.
+    \item Criptografia baseada em substituição polialfabética.
+    \item Fácil de implementar manualmente.
+\end{itemize}
 
-E mais outra em linha própria:
-$$e^{i\pi} + 1 = 0$$
+\section{Cifra de Playfair}
+A cifra de Playfair é uma cifra de digramas, substituindo pares de letras do texto por pares correspondentes na tabela de substituição 5x5 (ou maior, conforme necessário).  
+Principais características:
+\begin{itemize}
+    \item Operação por pares de letras (digramas).
+    \item Substituição baseada em posição de linhas e colunas.
+    \item Maior segurança contra ataques de frequência em comparação com cifras monoalfabéticas.
+\end{itemize}
 
-\subsection{Título de uma subsecção}
-\subsubsection{Título de parágrafo de texto normal}
+\section{Data Encryption Standard (DES)}
+DES é uma cifra de bloco simétrica que processa blocos de 64 bits usando uma chave de 56 bits. Opera através de múltiplas rodadas de permuta e substituição, baseadas em funções de Feistel.
+\begin{itemize}
+    \item Tamanho do bloco: 64 bits.
+    \item Tamanho da chave: 56 bits (geralmente armazenada em 64 bits).
+    \item Utiliza 16 rodadas de transformação.
+    \item Segurança limitada pelos padrões atuais; mais adequada para estudo educacional.
+\end{itemize}
 
-%https://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf
-%https://www.overleaf.com/learn/latex/Articles/Getting_started_with_BibLaTeX
-Eis duas citações: como alegou \textcite{book:Brooks1995}, adicionar mais pessoas a um projeto de software atrasado só o torna ainda mais atrasado.
-Os modelos conceptuais de dados que têm por objetivo unificar diferentes visões dos dados são muito importantes \parencite{Chen1976}. E mais exemplos de citações \parencite{AndroidDoc},
-\parencite[p. 120]{book:Brooks1995},
-\parencite{Chen1976}
-A Figura \ref{fig:exemplofig} apresenta os vários tipos de diagrama da Unified Modeling Language (UML). É uma figura "flutuante"\ o que significa que a sua localização será decidida pelo \LaTeX.
+\section{Advanced Encryption Standard (AES)}
+AES é uma cifra de bloco simétrica moderna, baseada em substituição e permutação em múltiplas rodadas. Suporta chaves de 128, 192 ou 256 bits.
+\begin{itemize}
+    \item Tamanho do bloco: 128 bits.
+    \item Tamanhos de chave: 128, 192, 256 bits.
+    \item Algoritmo baseado em transformações matemáticas em matrizes de bytes (\textit{state matrix}).
+    \item Alta segurança e eficiência, recomendado para aplicações reais.
+\end{itemize}
 
-\begin{figure}[!htb]
+\section{Comparação entre Cifras Clássicas e Modernas}
+\begin{table}[h!]
 \centering
-\caption{Exemplo de Figura flutuante (\textit{in} \url{http://en.wikipedia.org/wiki/Class_diagram})}
-\includegraphics[width=13cm]{exemploFig}
-\label{fig:exemplofig}
-\end{figure}
-
-
-Se pretender que a figura fique no local em que está (sem ser um objeto flutuante) então pode fazer como na figura seguinte (Fig. \ref{fig:exemplofigFixa}).
-
-\begin{center}
-
-\captionof{figure}{Exemplo de Figura não flutuante (\textit{in} \url{http://en.wikipedia.org/wiki/Class_diagram})}
-\includegraphics[width=\textwidth]{exemploFig}
-%\includegraphics[width=0.5\textwidth]{exemploFig}
-\label{fig:exemplofigFixa}
-\end{center}
-
-
-%Exemplo de listagem de código Java.
-%\lstlisting{
-
-\section{Exemplos de Listagens}
-
-
-A Listagem \ref{lst:javaparcial} apresenta apenas o método \lstinline[language=java]$void Quicksort(int A[], int f, int l)$, apresentado por  \textcite{Quicksort1962}. Para tal, são indicadas a linha inicial e a linha final a importar do ficheiro.
-
-
-\lstinputlisting[language=java,abovecaptionskip=20pt,caption={Exemplo de listagem de parte de um ficheiro Java na pasta listagens.},{label=lst:javaparcial},firstline=38,lastline=44]{listagens/quicksort.java}
-
-
-%\pagebreak % para forçar uma mudança de página
-%%%%%%%%%%%%%%%%%%%%
-\section{Um exemplo de tabela}
-
-A Tabela \ref{tab:casoFIXO} apresenta os resultados de aplicação de quatro métodos a um caso.
-Não é suportado (ainda) uma distinção entre "Quadro"\ e "Tabela"\ dado que essa distinção não parece estar formalizada em Portugal (ver, por exemplo, a resposta no \href{https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/tabela-vs-quadro-e-figura-vs-ilustracao/32273}{ciberdúvidas}).
-
-\noindent\begin{minipage}{\linewidth}
-\captionof{table}{Uma tabela de exemplo não flutuante} % título da tabela
-\begin{tabular}{l l c r} % duas colunas à esquerda (l l), uma ao centro (c) e uma à direita (r) (4 colunas)
-\hline\hline %insere duas linhas horizontais
-Caso & Método 1 & Método 2 & Método 3 \\ [0.5ex] % insere tabela 
-\hline % insere uma linha horizontal
-1 & 50 & 837 & 970 \\ % insure corpo da tabela
-2 & 47 & 877 & 230 \\
-3 & 31 & 25 & 415 \\
-4 & 35 & 144 & 2356 \\
-5 & 45 & 300 & 556 \\ [1ex] % [1ex] adiciona espaço vertical
-\hline %insere uma linha horizontal
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Característica} & \textbf{Clássicas} & \textbf{Modernas} \\
+\hline
+Entrada & Texto puro ASCII & Texto ou binário \\
+\hline
+Segurança & Baixa, vulnerável a frequência & Alta, resistente a ataques conhecidos \\
+\hline
+Chave & Normalmente curta e textual & Longa e binária (128-256 bits) \\
+\hline
+Implementação & Manual, simples & Algoritmos complexos, bibliotecas \\
+\hline
 \end{tabular}
-\label{tab:casoFIXO} % é utilizada para referir a tabela no texto
-\\ %% linha em braco
-\textit{Nota}: uma nota. remover se não for necessária.\\
-\end{minipage}
-
-Ou, a Tabela \ref{tab:caso}, em versão flutuante :
-
-%baseado num exemplo em http://www1.maths.leeds.ac.uk/latex/TableHelp1.pdf
-\begin{table}[!htb]
-\caption{Uma tabela de exemplo} 
-\begin{tabular}{l l c r} % duas colunas à esquerda (l l), uma ao centro (c) e uma à direita (r) (4 colunas)
-\hline\hline %insere duas linhas horizontais
-Caso & Método 1 & Método 2 & Método 3 \\ [0.5ex] % insere tabela 
-\hline % insere uma linha horizontal
-1 & 50 & 837 & 970 \\ % insere corpo da tabela
-2 & 47 & 877 & 230 \\
-3 & 31 & 25 & 415 \\
-4 & 35 & 144 & 2356 \\
-5 & 45 & 300 & 556 \\ [1ex] % [1ex] adiciona espaço vertical
-\hline %insere uma linha horizontal
-\end{tabular}
-\label{tab:caso} % é utilizada para referir a tabela no texto
-\\ %% linha em braco
-\textit{Nota}: uma nota. remover se não for necessária.\\
+\caption{Comparação entre cifras clássicas e modernas.}
 \end{table}
-
 

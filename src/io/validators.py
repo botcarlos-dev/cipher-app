@@ -1,5 +1,9 @@
 from pathlib import Path
 
+class ValidationError(Exception):
+    """Raised when validation of cipher inputs fails."""
+    pass
+
 class Validators:
     @staticmethod
     def file_exists(path: str) -> bool:

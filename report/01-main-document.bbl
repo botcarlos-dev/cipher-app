@@ -1,0 +1,523 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global}
+    \entry{pycryptodome-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fed98f88e670d1a4944c68a5725b0933}{%
+           family={{Legrandin, P.}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{fullhash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{bibnamehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{authorbibnamehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{authornamehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{authorfullhash}{fed98f88e670d1a4944c68a5725b0933}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{PyCryptodome Documentation}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.pycryptodome.org/
+      \endverb
+      \verb{url}
+      \verb https://www.pycryptodome.org/
+      \endverb
+    \endentry
+    \entry{aes-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a44b6b00e5eebd7494e1fd00658685e2}{%
+           family={{NIST}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{bibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorbibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authornamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \field{extraname}{1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Advanced Encryption Standard (AES)}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/projects/advanced-encryption-standard-aes
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/projects/advanced-encryption-standard-aes
+      \endverb
+    \endentry
+    \entry{des-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a44b6b00e5eebd7494e1fd00658685e2}{%
+           family={{NIST}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{bibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorbibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authornamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \field{extraname}{2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Data Encryption Standard (DES)}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/projects/data-encryption-standard-des
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/projects/data-encryption-standard-des
+      \endverb
+    \endentry
+    \entry{python-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c7b5508dc5e59a2846d22617276cc27c}{%
+           family={{Python Software Foundation}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{bibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorbibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authornamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Python Documentation}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://docs.python.org/3/
+      \endverb
+      \verb{url}
+      \verb https://docs.python.org/3/
+      \endverb
+    \endentry
+    \entry{pyqt6-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4bd52b64a9681a323e2ac999d1a23602}{%
+           family={{Riverbank Computing Limited}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{fullhash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{bibnamehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{authorbibnamehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{authornamehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{authorfullhash}{4bd52b64a9681a323e2ac999d1a23602}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{PyQt6 Documentation}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.riverbankcomputing.com/static/Docs/PyQt6/
+      \endverb
+      \verb{url}
+      \verb https://www.riverbankcomputing.com/static/Docs/PyQt6/
+      \endverb
+    \endentry
+    \entry{stackoverflow}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5f84de3ac0a58f955caa9cb0d253dfc1}{%
+           family={{Stack Overflow contributors}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{fullhash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{bibnamehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{authorbibnamehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{authornamehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{authorfullhash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Stack Overflow}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://stackoverflow.com/
+      \endverb
+      \verb{url}
+      \verb https://stackoverflow.com/
+      \endverb
+    \endentry
+    \entry{playfair-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Playfair Cipher}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Playfair_cipher
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Playfair_cipher
+      \endverb
+    \endentry
+    \entry{vigenere-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Vigenère Cipher}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global}
+    \entry{pycryptodome-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fed98f88e670d1a4944c68a5725b0933}{%
+           family={{Legrandin, P.}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{fullhash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{bibnamehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{authorbibnamehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{authornamehash}{fed98f88e670d1a4944c68a5725b0933}
+      \strng{authorfullhash}{fed98f88e670d1a4944c68a5725b0933}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{PyCryptodome Documentation}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.pycryptodome.org/
+      \endverb
+      \verb{url}
+      \verb https://www.pycryptodome.org/
+      \endverb
+    \endentry
+    \entry{aes-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a44b6b00e5eebd7494e1fd00658685e2}{%
+           family={{NIST}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{bibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorbibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authornamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \field{extraname}{1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Advanced Encryption Standard (AES)}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/projects/advanced-encryption-standard-aes
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/projects/advanced-encryption-standard-aes
+      \endverb
+    \endentry
+    \entry{des-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a44b6b00e5eebd7494e1fd00658685e2}{%
+           family={{NIST}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{bibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorbibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authornamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \field{extraname}{2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Data Encryption Standard (DES)}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://csrc.nist.gov/projects/data-encryption-standard-des
+      \endverb
+      \verb{url}
+      \verb https://csrc.nist.gov/projects/data-encryption-standard-des
+      \endverb
+    \endentry
+    \entry{python-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c7b5508dc5e59a2846d22617276cc27c}{%
+           family={{Python Software Foundation}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{bibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorbibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authornamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Python Documentation}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://docs.python.org/3/
+      \endverb
+      \verb{url}
+      \verb https://docs.python.org/3/
+      \endverb
+    \endentry
+    \entry{pyqt6-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4bd52b64a9681a323e2ac999d1a23602}{%
+           family={{Riverbank Computing Limited}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{fullhash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{bibnamehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{authorbibnamehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{authornamehash}{4bd52b64a9681a323e2ac999d1a23602}
+      \strng{authorfullhash}{4bd52b64a9681a323e2ac999d1a23602}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{PyQt6 Documentation}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.riverbankcomputing.com/static/Docs/PyQt6/
+      \endverb
+      \verb{url}
+      \verb https://www.riverbankcomputing.com/static/Docs/PyQt6/
+      \endverb
+    \endentry
+    \entry{stackoverflow}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5f84de3ac0a58f955caa9cb0d253dfc1}{%
+           family={{Stack Overflow contributors}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{fullhash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{bibnamehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{authorbibnamehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{authornamehash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \strng{authorfullhash}{5f84de3ac0a58f955caa9cb0d253dfc1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Stack Overflow}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://stackoverflow.com/
+      \endverb
+      \verb{url}
+      \verb https://stackoverflow.com/
+      \endverb
+    \endentry
+    \entry{playfair-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Playfair Cipher}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Playfair_cipher
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Playfair_cipher
+      \endverb
+    \endentry
+    \entry{vigenere-doc}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Acedido em 3 de Dezembro de 2025}
+      \field{title}{Vigenère Cipher}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

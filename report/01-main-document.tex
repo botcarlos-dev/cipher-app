@@ -1,3 +1,5 @@
+% !TEX program = lualatex
+% !TEX root = 01-main-document.tex
 % Template for final reports and dissertations (Instituto Politécnico de Beja)
 % Author: João Paulo Barros, joao.barros@ipbeja.pt
 
@@ -24,9 +26,9 @@
 %\input{parte-inicial/agradecimentos}
 
 \indicegeral  
-\indicedefiguras % Remover se houver menos de 5 figuras
-\indicedetabelas % Remover se houver menos de 5 tabelas
-\indicedelistagens % Remover se houver menos de 5 listagens
+%\indicedefiguras % Remover se houver menos de 5 figuras
+%\indicedetabelas % Remover se houver menos de 5 tabelas
+%\indicedelistagens % Remover se houver menos de 5 listagens
 % Opcional
 %\include{parte-inicial/abreviaturas} 
 % Opcional
@@ -38,6 +40,9 @@
 \input{capitulos/capitulo1-introducao} % capitulo 1
 \input{capitulos/capitulo2}
 \input{capitulos/capitulo3}
+\input{capitulos/capitulo4}
+\input{capitulos/capitulo5}
+\input{capitulos/capitulo6}
 % para adicionar o  capítulo N adicione a linha \input{capituloN} e crie o ficheiro 
 % capituloN.tex na directoria "capitulos" 
 
@@ -48,17 +53,18 @@
 
 %\printbibliography[heading=bibintoc]
 \sloppy
+\nocite{*}
 \printbibliography[heading=subbibliography]
 \thispagestyle{empty}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\apendices
-\input{apendices/apendice1}
+%\apendices
+%\input{apendices/apendice1}
 % para adicionar o  apêndice N adicione a linha \input{apendiceN} e crie o ficheiro 
 % apendiceN.tex na directoria "apendices" 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\anexos
-\input{anexos/anexo1}
+%\anexos
+%\input{anexos/anexo1}
 % para adicionar o  anexo N adicione a linha \input{anexoN} e crie o ficheiro 
 % anexoN.tex na directoria "anexos" 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

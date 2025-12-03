@@ -1,0 +1,29 @@
+\chapter{Interface Gráfica}
+
+A aplicação apresenta uma interface gráfica simples e intuitiva, desenvolvida com \texttt{PyQt6}. O objetivo principal é permitir ao utilizador selecionar a cifra desejada, os ficheiros de entrada (mensagem, chave e tabela, quando necessário) e executar operações de cifra ou decifra com facilidade.
+
+\section{Componentes da Interface}
+
+\begin{itemize}
+    \item \textbf{Seletor de Cifra:} Permite escolher entre Vigenère, Playfair, DES e AES, incluindo opções adicionais como tamanho da chave para AES.
+    \item \textbf{Campos de Ficheiros:} Entradas de texto com botões de navegação para selecionar os ficheiros de mensagem, chave e tabela.
+    \item \textbf{Botões de Operação:} Botões para \textit{Encrypt} e \textit{Decrypt} que acionam o controlador de operações.
+    \item \textbf{Área de Resultados:} Mostra mensagens de sucesso ou erro e o caminho do ficheiro de saída gerado.
+    \item \textbf{Barra de Estado:} Indica o progresso da operação e erros.
+\end{itemize}
+
+\section{Fluxo de Interação}
+
+\begin{enumerate}
+    \item O utilizador seleciona a cifra e os ficheiros necessários.
+    \item Ao clicar em \textit{Encrypt} ou \textit{Decrypt}, o \texttt{OperationController} valida os dados e executa o algoritmo correspondente.
+    \item O resultado é gravado num ficheiro de saída específico e uma mensagem de confirmação é exibida na interface.
+\end{enumerate}
+
+\section{Considerações de Usabilidade}
+\begin{itemize}
+    \item Layout simples com campos claros para cada tipo de ficheiro.
+    \item Mensagens de erro detalhadas ajudam o utilizador a corrigir problemas rapidamente.
+    \item Operações de cifra e decifra são executadas de forma transparente, sem exigir conhecimento prévio de criptografia.
+\end{itemize}
+

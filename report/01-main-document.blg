@@ -1,0 +1,19 @@
+[0] Config.pm:306> INFO - This is Biber 2.18
+[0] Config.pm:309> INFO - Logfile is '01-main-document.blg'
+[87] biber:340> INFO - === Wed Dec  3, 2025, 19:36:52
+[104] Biber.pm:418> INFO - Reading '01-main-document.bcf'
+[180] Biber.pm:975> INFO - Using all citekeys in bib section 0
+[199] Biber.pm:4401> INFO - Processing section 0
+[210] Biber.pm:4592> INFO - Looking for bibtex file '03-bibliography.bib' for section 0
+[211] bibtex.pm:1713> INFO - LaTeX decoding ...
+[218] bibtex.pm:1518> INFO - Found BibTeX data source '03-bibliography.bib'
+[290] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+[290] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[290] Biber.pm:4221> INFO - Sorting list 'apa/apasortcite//global/global' of type 'entry' with template 'apa' and locale 'pt-PT'
+[290] Biber.pm:4227> INFO - No sort tailoring available for locale 'pt-PT'
+[308] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[308] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+[308] Biber.pm:4221> INFO - Sorting list 'apa/global//global/global' of type 'entry' with template 'apa' and locale 'pt-PT'
+[308] Biber.pm:4227> INFO - No sort tailoring available for locale 'pt-PT'
+[319] bbl.pm:654> INFO - Writing '01-main-document.bbl' with encoding 'UTF-8'
+[326] bbl.pm:757> INFO - Output to 01-main-document.bbl

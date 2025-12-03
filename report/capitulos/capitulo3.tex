@@ -1,8 +1,82 @@
-\chapter{Título do Capítulo}
-\label{cap3}
+\chapter{Arquitetura e Implementação}
 
-Mais umas citações \cite{AndroidDoc, Chen1976}
+A aplicação foi desenvolvida em Python, utilizando a biblioteca \texttt{PyQt6} para a interface gráfica. A estrutura do projeto segue boas práticas de separação de responsabilidades, facilitando manutenção e testes.  
 
-%a linha seguinte deve ser substituída pelo texto do capítulo
-\lipsum
+\begin{lstlisting}[style=tree]
+cipher-app/
+├── report/               
+├── samples/              
+├── src/                  
+│   ├── controllers/      
+│   │   └── operation_controller.py
+│   ├── crypto/
+│   │   ├── classical/    
+│   │   │   ├── vigenere.py
+│   │   │   └── playfair.py
+│   │   └── modern/       
+│   │       ├── des.py
+│   │       └── aes.py
+│   ├── gui/              
+│   │   ├── main_window.py
+│   │   ├── cipher_selector.py
+│   │   └── dialogs.py
+│   └── io/               
+│       ├── file_manager.py
+│       ├── key_manager.py
+│       └── validators.py
+│               
+├── venv/                 
+└── requirements.txt      
+\end{lstlisting}
+
+\section{Componentes Principais}
+
+\subsection{Módulo \texttt{controllers}}
+O \texttt{OperationController} recebe as interações da interface gráfica e invoca os algoritmos de cifra/decifra correspondentes. Valida os ficheiros de entrada, lê mensagens, chaves e tabelas (quando aplicável) e direciona os resultados para ficheiros de saída.  
+
+\subsection{Módulo \texttt{crypto}}
+\begin{itemize}
+    \item \textbf{Classical:} Vigenère e Playfair implementadas manualmente, processando apenas texto ASCII.
+    \item \textbf{Modern:} DES e AES utilizam bibliotecas criptográficas (\texttt{pycryptodome}), operando sobre ficheiros binários.
+\end{itemize}
+
+\subsection{Módulo \texttt{io}}
+Responsável por abstrair operações com ficheiros e validações:
+\begin{itemize}
+    \item \texttt{FileManager}: leitura/escrita de ficheiros texto e binários.
+    \item \texttt{KeyManager}: carregamento e validação de chaves.
+    \item \texttt{Validators}: funções auxiliares para verificação de ficheiros e caracteres.
+\end{itemize}
+
+\subsection{Módulo \texttt{gui}}
+O módulo gráfico implementa:
+\begin{itemize}
+    \item Janela principal (\texttt{main\_window.py}) com campos de seleção de ficheiros, escolha de cifra e botões de operação.
+    \item \texttt{CipherSelector} para escolher a cifra e parâmetros adicionais (ex: tamanho da chave AES).
+    \item Dialogs para mensagens de erro ou sucesso.
+\end{itemize}
+
+\section{Fluxo de Dados na Aplicação}
+
+\begin{enumerate}
+    \item O utilizador seleciona a cifra, os ficheiros de mensagem e chave, e opcionalmente uma tabela.
+    \item O \texttt{OperationController} valida os ficheiros e lê os dados.
+    \item Dependendo da cifra:
+    \begin{itemize}
+        \item Clássicas (Vigenère/Playfair): operam sobre strings de texto ASCII.
+        \item Modernas (DES/AES): operam sobre dados binários, utilizando chaves em bytes.
+    \end{itemize}
+    \item O resultado é gravado em ficheiro de saída específico (\texttt{samples/output\_cifra}).
+    \item Mensagem de sucesso ou erro é exibida na interface gráfica.
+\end{enumerate}
+
+\section{Considerações de Implementação}
+
+\begin{itemize}
+    \item A aplicação separa claramente lógica de cifragem, interface gráfica e manipulação de ficheiros, seguindo princípios de \textit{MVC}.
+    \item Cifras clássicas foram implementadas sem bibliotecas externas, garantindo entendimento completo do algoritmo.
+    \item Cifras modernas utilizam funções consolidadas (\texttt{pycryptodome}) para garantir segurança e eficiência.
+    \item Todas as operações com ficheiros binários (DES/AES) são realizadas com leitura/escrita em modo binário para compatibilidade.
+    \item Tratamento de erros robusto na interface gráfica: ficheiros inexistentes, chaves inválidas ou caracteres não suportados.
+\end{itemize}
 

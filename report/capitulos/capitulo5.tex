@@ -1,0 +1,30 @@
+\chapter{Testes e Validação Manual}
+
+Durante o desenvolvimento, todos os testes foram realizados manualmente, utilizando a aplicação gráfica e ficheiros de exemplo. O objetivo foi garantir que todas as cifras funcionassem corretamente e que o tratamento de erros na interface fosse robusto.
+
+\section{Procedimento de Teste}
+
+Para cada cifra, o seguinte procedimento foi seguido:
+
+\begin{enumerate}
+    \item Selecionar a cifra desejada (Vigenère, Playfair, DES ou AES).
+    \item Escolher o ficheiro de mensagem e, se aplicável, ficheiros de chave e tabela.
+    \item Executar a operação de \textit{Encrypt} e verificar que o ficheiro de saída foi gerado corretamente.
+    \item Executar a operação de \textit{Decrypt} e comparar o resultado com o ficheiro original.
+    \item Testar casos de erro, como ficheiros inexistentes, chaves inválidas ou caracteres não suportados, para verificar mensagens de alerta.
+\end{enumerate}
+
+\section{Resultados Observados}
+
+\begin{itemize}
+    \item \textbf{Vigenère:} Todas as mensagens de texto ASCII foram cifradas e decifradas corretamente, respeitando a tabela e a chave fornecida.
+    \item \textbf{Playfair:} Digramas foram processados corretamente; caracteres repetidos e finais foram tratados com o caractere de preenchimento "X".
+    \item \textbf{DES:} Ficheiros binários foram criptografados e descriptografados com sucesso, respeitando o padding PKCS7.
+    \item \textbf{AES:} Ficheiros binários foram criptografados usando CBC com IV aleatório e descriptografados corretamente, validando o tamanho da chave selecionado na interface.
+    \item \textbf{Validação de Erros:} Mensagens de erro apropriadas foram exibidas quando ficheiros não existiam, chaves eram inválidas ou caracteres não suportados estavam presentes.
+\end{itemize}
+
+\section{Conclusão dos Testes}
+
+Todos os testes manuais confirmaram que a aplicação funciona conforme o esperado para as quatro cifras implementadas. A interface fornece feedback adequado ao utilizador e todas as operações seguem o fluxo correto de leitura, processamento e escrita de ficheiros.
+
